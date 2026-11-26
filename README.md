@@ -1,2 +1,3 @@
-# webdevAssi2
-Assignment 2
+My First Repository
+
+Updated README through GitHub.
